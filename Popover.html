@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popover top,bottom,left,right</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script>
+        $(function(){
+            $('[data-toggle="popover"]').popover()
+        })
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h3>Popover example</h3>
+        <pre>
+
+        </pre>
+        <center>
+<!--popover top-->            
+            <button type="button" class="btn btn-secondary" data-container="body" data-toggle="popover" data-placement="top" data-content="Hello everyone.">popover on top</button>
+<!--popover bottom-->            
+            <button type="button" class="btn btn-secondary" data-container="body" data-toggle="popover" data-placement="bottom" data-content="Hello everyone.">popover on bottom</button>
+<!--popover left-->            
+            <button type="button" class="btn btn-secondary" data-container="body" data-toggle="popover" data-placement="left" data-content="Hello everyone.">popover on left</button>
+<!--popover right-->            
+            <button type="button" class="btn btn-secondary" data-container="body" data-toggle="popover" data-placement="right" data-content="Hello everyone.">popover on right</button>
+        </center>
+        <br>
+        <h3>Automatic popover close</h3>
+        <pre>
+
+        </pre>
+        <center>
+<!--data trigger is used-->            
+            <button type="button" class="btn btn-secondary" data-container="body" data-toggle="popover" data-trigger="focus" data-placement="top" data-content="Hello everyone.">popover on top</button>
+            <button type="button" class="btn btn-secondary" data-container="body" data-toggle="popover" data-trigger="focus" data-placement="bottom" data-content="Hello everyone.">popover on bottom</button>
+            <button type="button" class="btn btn-secondary" data-container="body" data-toggle="popover" data-trigger="focus" data-placement="left" data-content="Hello everyone.">popover on left</button>
+            <button type="button" class="btn btn-secondary" data-container="body" data-toggle="popover" data-trigger="focus" data-placement="right" data-content="Hello everyone.">popover on right</button>
+        </center>
+    </div>
+</body>
+</html>

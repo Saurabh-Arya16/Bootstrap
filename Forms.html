@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Bootstrap form</h1>
+            <form>
+<!--form group-->
+                <div class="form-group">
+                    <label for="">Email:</label>
+                        <input type="email" class="form-control" placeholder="Enter email" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="">Password:</label>
+                        <input type="password" class="form-control" placeholder="Enter password" name="password">
+                </div>
+<!--form check inline only used for check box and radio button-->                
+                <div class="form-check-inline">
+                    <label>Gender-
+                        <input type="checkbox" class="form-check-input"  value="opt1">Male
+                    </label>
+                </div>
+                <div class="form-check-inline">
+                    <label>
+                        <input type="checkbox" class="form-check-input" class="form-control"  value="opt2">Female
+                    </label>
+                </div><br>
+                <div class="form-check-inline">
+                    <label>Status-
+                        <input type="radio" class="form-check-input" name="radio1">single
+                    </label>
+                </div>
+                <div class="form-check-inline">
+                    <label>
+                        <input type="radio" class="form-check-input" name="radio1">married
+                    </label>
+                </div>
+<!--form control-->
+                <div class="form-group">
+                    <label>Comment:</label><textarea class="form-control" rows="5" id="comment" style="resize: none;"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Select list</label>
+                    <select class="form-control">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>2</option>
+                        <option>4</option>
+                    </select>
+                    <label for="name">Multiple select list</label>
+                    <select multiple class="form-control">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                    </select>
+                    <label><input class="form-check-input" type="checkbox" name="remember">Remember me</label>
+                </div>
+                <button type="submit" class="btn btn-success">Submit</button>
+            </form>
+    </div>
+</body>
+</html>

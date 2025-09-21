@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>affix</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+<style>
+    .affix{
+        top:0;
+        width:100%
+    }
+</style>
+<body>
+    <div class="container-fluid" style="background-color: #3e4;color: #fff;height: 200px;">
+        <h1>Bootstrap Affix example</h1>
+        <h3>Fixed navbar on scroll</h3>
+        <p>the navbar is attached to the top of the page after you have scrolled a specified amount of pixels.</p>
+    </div>
+    <nav class="navbar navbar-inverse" data-spy="affix" data-offset-top="100">
+        <ul class="nav navbar-nav">
+            <li class="active"><a href="#">Basic topnav</a></li>
+            <li><a href="#">Page 1</a></li>
+            <li><a href="#">Page 2</a></li>
+            <li><a href="#">Page 3</a></li>
+        </ul>
+    </nav>
+
+    <div class="container-fluid" style="height: 1000px;">
+        <h1>some text to enable scrolling</h1>
+        <h1>some text to enable scrolling</h1>
+        <h1>some text to enable scrolling</h1>
+        <h1>some text to enable scrolling</h1>
+        <h1>some text to enable scrolling</h1>
+        <h1>some text to enable scrolling</h1>
+        <h1>some text to enable scrolling</h1>
+        <h1>some text to enable scrolling</h1>
+        <h1>some text to enable scrolling</h1>
+        <h1>some text to enable scrolling</h1>
+        <h1>some text to enable scrolling</h1>
+        <h1>some text to enable scrolling</h1>
+    </div>   
+</body>
+</html>

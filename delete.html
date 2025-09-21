@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="ca_style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-3-typeahead/4.0.2/bootstrap3-typeahead.min.js"></script>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="style.css" />
+    <script>
+        $(document).ready(function(){
+            $('[data-toggle="tooltip"]').tooltip();
+        })
+        $(document).ready(function(){
+            $('[data-toggle="popover"]').popover();
+        })
+        $(document).ready(function(){
+            var states=['punjab','delhi','goa'];
+            var cities=['bhuj','mon','local'];
+
+            $('#searchstate').typehead({
+                source:states
+            });
+            $('#city').typehead({
+                source:cities
+            });
+        })
+    </script>
+    <style>
+        .p-pr{
+            margin: 20px;
+        }
+        .progress{
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+<!--collapse-->  
+        <h1>collapse</h1>      
+        <button type="button" class="btn btn-primary" data-toggle="collapse" data-target="#lp">click me</button>
+        <div id="lp" class="collapse">
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam cumque perferendis dolor eos recusandae? Deleniti aliquid architecto quod ducimus voluptatem, maiores aliquam nulla laboriosam quaerat eum laborum est voluptate alias.</p>
+        </div>
+<!--types of navigation-->  
+        <h1>types of navigation</h1>
+        <ul class="nav justify-content-center">
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+        </ul>
+        <ul class="nav justify-content-end">
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+        </ul>
+        <ul class="nav flex-column">
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+        </ul>
+        <ul class="nav">
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">joke</a></li>
+        </ul>
+<!--tooltip-->
+        <h1>tooltip</h1>
+        <button type="button" class="btn btn-primary" data-toggle="tooltip" data-placement="top" title="go back">click me</button>
+        <button type="button" class="btn btn-primary" data-toggle="tooltip" data-placement="bottom" title="go back">click me</button>
+        <button type="button" class="btn btn-primary" data-toggle="tooltip" data-placement="left" title="go back">click me</button>
+        <button type="button" class="btn btn-primary" data-toggle="tooltip" data-placement="right" title="go back">click me</button>
+<!--popover-->
+        <h1>popover</h1>
+        <button type="button" class="btn btn-secondary" data-toggle="popover" data-placement="top" data-container="body" data-content="left click">click me</button>
+        <button type="button" class="btn btn-secondary" data-toggle="popover" data-placement="bottom" data-container="body" data-content="left click">click me</button>
+        <button type="button" class="btn btn-secondary" data-toggle="popover" data-placement="left" data-container="body" data-content="left click">click me</button>
+        <button type="button" class="btn btn-secondary" data-toggle="popover" data-placement="right" data-container="body" data-content="left click">click me</button>
+
+        <button type="button" class="btn btn-success" data-toggle="popover" data-placement="top" data-trigger="focus" data-container="body" data-content="left click">click me</button>
+        <button type="button" class="btn btn-success" data-toggle="popover" data-placement="bottom" data-trigger="focus" data-container="body" data-content="left click">click me</button>
+        <button type="button" class="btn btn-success" data-toggle="popover" data-placement="left" data-trigger="focus" data-container="body" data-content="left click">click me</button>
+        <button type="button" class="btn btn-success" data-toggle="popover" data-placement="right" data-trigger="focus" data-container="body" data-content="left click">click me</button>
+<!--heading-->
+        <h1><u>heading</u></h1>
+        <p class="h1">hello</p>
+        <p class="h2">hello</p>
+        <p class="h3">hello</p>
+        <p class="h4">hello</p>
+        <p class="h5">hello</p>
+<!--font style-->        
+        <h2><u>font style</u></h2>
+        <p class="font-weight-bold">oops</p>
+        <p class="font-weight-normal">oops</p>
+        <p class="font-weight-light">oops</p>
+        <p class="font-italic">oops</p>
+<!--display-->        
+        <h2><u>Display</u></h2>
+        <h1 class="display-1">size</h1>
+        <h1 class="display-2">size</h1>
+        <h1 class="display-3">size</h1>
+        <h1 class="display-4">size</h1>
+        <h1 class="display-5">size</h1>
+<!--image-->        
+        <h2><u>Image</u></h2>
+        <img src="Butterfly.jpg" class="img-thumbnail" height="200" width="200">
+        <img src="Butterfly.jpg" class="rounded-circle" height="200" width="200">
+        <img src="Butterfly.jpg" class="img-fluid" height="200" width="200">
+        <img src="Butterfly.jpg" class="rounded" height="200" width="200"><br>
+        <img src="Butterfly.jpg" class="mx-auto d-block" height="200" width="200">
+<!--text size-->        
+        <h2><u>text size</u></h2>
+        <p class="text-uppercase">helo</p>
+        <p class="text-lowercase">HELO</p>
+        <p class="text-capitalize">helo</p>
+<!--colors-->
+        <h2><u>colors</u></h2>
+        <p class="text-primary">click me</p>
+        <p class="text-secondary">click me</p>
+        <p class="text-danger">click me</p>
+        <p class="text-warning">click me</p>
+        <p class="text-success">click me</p>
+        <p class="text-info">click me</p>
+        <p class="text-light bg-dark">click me</p>
+        <p class="text-dark">click me</p>
+<!--badge-->
+        <h2><u>badges</u></h2>
+        <button type="button" class="badge badge-primary">pill</button>
+        <button type="button" class="badge badge-secondary">pill</button>
+        <button type="button" class="badge badge-danger">pill</button>
+        <button type="button" class="badge badge-warning">pill</button>
+        <button type="button" class="badge badge-success">pill</button>
+        <button type="button" class="badge badge-info">pill</button>
+        <button type="button" class="badge badge-light">pill</button>
+        <button type="button" class="badge badge-dark">pill</button>
+
+        <button type="button" class="badge badge-pill badge-primary">pill</button>
+        <button type="button" class="badge badge-pill badge-secondary">pill</button>
+        <button type="button" class="badge badge-pill badge-danger">pill</button>
+        <button type="button" class="badge badge-pill badge-warning">pill</button>
+        <button type="button" class="badge badge-pill badge-success">pill</button>
+        <button type="button" class="badge badge-pill badge-info">pill</button>
+        <button type="button" class="badge badge-pill badge-light">pill</button>
+        <button type="button" class="badge badge-pill badge-dark">pill</button>
+<!--breadcrumbs-->
+        <h2><u>breadcrumbs</u></h2>
+        <ul class="breadcrumb">
+            <li class="breadcrumb-item"><a href="#"></a>home</li>
+            <li class="breadcrumb-item"><a href="#"></a>home</li>
+            <li class="breadcrumb-item"><a href="#"></a>home</li>
+        </ul>
+<!--types of dropdown-->        
+        <h2><u>types of dropdown</u></h2>
+        <div class="dropdown">
+            <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown">click me</button>
+            <div class="dropdown-menu">
+                <li class="dropdown-item">ok</li>
+                <li class="dropdown-item">ok</li>
+                <li class="dropdown-item">ok</li>
+            </div>
+        </div><br>
+        <div class="dropdown dropright">
+            <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown">click me</button>
+            <div class="dropdown-menu">
+                <li class="dropdown-item">ok</li>
+                <li class="dropdown-item">ok</li>
+                <li class="dropdown-item">ok</li>
+            </div>
+        </div><br>
+        <div class="dropdown dropleft">
+            <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown">click me</button>
+            <div class="dropdown-menu">
+                <li class="dropdown-item">ok</li>
+                <li class="dropdown-item">ok</li>
+                <li class="dropdown-item">ok</li>
+            </div>
+        </div><br>
+        <div class="dropdown dropup">
+            <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown">click me</button>
+            <div class="dropdown-menu">
+                <li class="dropdown-item">ok</li>
+                <li class="dropdown-item">ok</li>
+                <li class="dropdown-item">ok</li>
+            </div>
+        </div><br>
+        <div class="dropdown">
+            <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown">click me</button>
+            <div class="dropdown-menu">
+                <li class="dropdown-item">ok</li>
+                <div class="dropdown-divider"></div><!--dropdown-divider-->
+                <li class="dropdown-item">ok</li>
+                <li class="dropdown-item">ok</li>
+            </div>
+        </div><br>
+        <div class="dropdown">
+            <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown">click me</button>
+            <div class="dropdown-menu">
+                <li class="dropdown-item">ok</li>
+                <h1 class="dropdown-header">yes</h1><!--dropdown header-->
+                <li class="dropdown-item">ok</li>
+                <li class="dropdown-item">ok</li>
+            </div>
+        </div>
+<!--grid-->        
+        <h2><u>grid</u></h2>
+        <div class="row">
+            <div class="col-sm-6 col-md-4 col-lg-8"><img src="Butterfly.jpg" height="200" width="500"></div>
+            <div class="col-sm-6 col-md-8 col-lg-4"><img src="Butterfly.jpg" height="200" width="500"></div>
+        </div>
+<!--list inline-->
+        <h2><u>list-inline</u></h2>
+        <ul class="list-inline">
+            <li class="list-inline-item">okk</li>
+            <li class="list-inline-item">okk</li>
+            <li class="list-inline-item">okk</li>
+        </ul>
+<!--list unstyled-->        
+        <h2><u>list unstyled</u></h2>
+        <ul class="list-unstyled">
+            <li>ok</li>
+            <li>ok</li>
+            <ul><li>yes</li><li>us</li></ul>
+        </ul>
+<!--nav drop down-->
+        <h2><u>nav drop down</u></h2>
+        <ul class="nav">
+            <li class="nav-item dropdown">
+                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">ok</a>
+                <div class="dropdown-menu">
+                    <a href="#" class="dropdown-item">mon</a>
+                    <a href="#" class="dropdown-item">mon</a>
+                    <a href="#" class="dropdown-item">mon</a>
+                </div>
+            </li>
+            <li class="nav-item"><a href="#" class="nav-link">home</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">home</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">home</a></li>
+        </ul>
+<!--nav pills-->        
+        <h2><u>nav pills</u></h2>
+        <ul class="nav nav-pills">
+            <li class="nav-item"><a href="#" class="nav-link active">toucj</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">toucj</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">toucj</a></li>
+        </ul>
+<!--nav tabs-->
+        <h2><u>nav tabs</u></h2>
+        <ul class="nav nav-tabs">
+            <li class="nav-item"><a href="#" class="nav-link active">toucj</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">toucj</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">toucj</a></li>
+        </ul>
+<!--nav toggle-->
+        <h2><u>nav togglebale</u></h2>
+        <ul class="nav nav-tabs">
+            <li class="nav-item">
+                <a class="nav-link active" data-toggle="tab" href="#home">home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-toggle="tab" href="#ok">ok</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-toggle="tab" href="#t">t</a>
+            </li>
+        </ul>
+        <div class="tab-content">
+            <div id="home" class="container tab-pane active">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, optio ipsum sequi necessitatibus autem iure commodi, minus explicabo deleniti doloremque nostrum possimus quibusdam velit nulla! Enim ea dolore voluptate magnam?</p>
+            </div>
+            <div id="ok" class="container tab-pane">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi fugit neque pariatur enim. Laudantium id, dolores voluptates sapiente quod culpa, obcaecati magnam minus ipsa velit voluptatum temporibus incidunt ad animi!</p>
+            </div>
+            <div id="t" class="container tab-pane">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A saepe quaerat, inventore ut similique ullam totam expedita exercitationem, pariatur impedit qui libero corporis, nesciunt sequi maiores illum sapiente possimus minima!</p>
+            </div>
+        </div>
+<!--progress bar-->   
+        <h2><u>progress bar</u></h2>
+        <div class="p-pr">
+            <div class="progress">
+                <div class="progress-bar bg-danger" style="width: 50%;">50</div>
+            </div>
+            <div class="progress">
+                <div class="progress-bar bg-danger progress-bar-striped progress-bar-animated" style="width: 50%;">50</div>
+            </div>
+        </div>
+<!--text alignment-->        
+        <h2><u>text alignment</u></h2>
+        <p class="text-left">ok</p>
+        <p class="text-right">ok</p>
+        <p class="text-center">ok</p>
+        <p class="text-justify">ok</p>
+<!--text format-->
+        <h2><u>text format</u></h2>
+        <p class="mark">ok</p>
+        <p class="lead">ok</p>
+        <p class="small">ok</p>
+<!--pagination-->
+        <h2><u>pagination</u></h2>
+        <ul class="pagination">
+            <li class="page-item"><a href="#" class="page-link">1</a></li>
+            <li class="page-item"><a href="#" class="page-link">1</a></li>
+            <li class="page-item"><a href="#" class="page-link">1</a></li>
+        </ul>
+        <ul class="pagination pagination-lg">
+            <li class="page-item"><a href="#" class="page-link">1</a></li>
+            <li class="page-item"><a href="#" class="page-link">1</a></li>
+            <li class="page-item"><a href="#" class="page-link">1</a></li>
+        </ul>
+        <ul class="pagination pagination-sm">
+            <li class="page-item"><a href="#" class="page-link">1</a></li>
+            <li class="page-item"><a href="#" class="page-link">1</a></li>
+            <li class="page-item"><a href="#" class="page-link">1</a></li>
+        </ul>
+        <ul class="pagination pagination-md">
+            <li class="page-item"><a href="#" class="page-link">1</a></li>
+            <li class="page-item"><a href="#" class="page-link">1</a></li>
+            <li class="page-item"><a href="#" class="page-link">1</a></li>
+        </ul>
+<!--alerts-->
+        <h2><u>all types of alerts</u></h2>
+        <div class="alert alert-danger"><strong>hello</strong></div>
+        <div class="alert alert-primary"><strong>hello</strong><a href="#" class="alert-link">alert link</a></div>
+        <div class="alert alert-success alert-dismissible">
+            <strong>ok</strong>
+            <button type="button" class="close" data-dismiss="alert">&times;</button>
+        </div>
+        <div class="alert alert-danger">
+            <p class="alert-heading">lok</p><hr>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nobis voluptates, consectetur ipsum cumque ipsam, perferendis, commodi ea animi error quas eos voluptatum quidem adipisci dicta fuga quae! Temporibus, quas et?</p>
+        </div>
+<!--card-->        
+        <h2><u>cards</u></h2>
+        <div class="card">
+            <div class="card-header">games</div>
+            <div class="card-body">play games</div>
+            <div class="card-footer">end</div>
+        </div>
+        <div class="card" style="width: 300px;">
+            <img src="Butterfly.jpg" height="200" width="200">
+            <div class="card-body">
+                <p class="card-title">Butterfly</p>
+                <p class="card-text">very rary</p>
+            </div>
+        </div>
+        <div class="card bg-danger text-white">
+            <div class="card-header">games</div>
+            <div class="card-body">play games</div>
+            <div class="card-footer">end</div>
+        </div>
+<!--typehead-->
+        <h2><u>typehead</u></h2>
+        <div class="tabbable">
+            <ul class="nav nav-tabs">
+                <li class="active">
+                    <a href="#tab1" data-toggle="tab">Section1</a>
+                </li>
+                <li class="active">
+                    <a href="#tab2" data-toggle="tab">Section2</a>
+                </li>
+            </ul>
+            <div class="tab-content">
+                <div class="tab-pane active" id="tab1">
+                    <form role="form"><div class="form-group">
+                        <input class="form-control" type="text" id="searchstate" placeholder="State of India">
+                     </div></form>
+                </div>
+                <div class="tab-pane" id="tab2">
+                    <form role="form"><div class="form-group">
+                        <input class="form-control" type="text" id="city" placeholder="City">
+                     </div></form>
+                </div>
+            </div>
+        </div>
+<!--carousel-->
+        <h2><u>carousel</u></h2>
+        <div id="place" class="carousel-slide" data-ride="carousel">
+            <ul class="carousel-indicators">
+                <li data-target="#place" data-slide-to="0" class="active"></li>
+                <li data-target="#place" data-slide-to="1"></li>
+                <li data-target="#place" data-slide-to="2" ></li>
+            </ul>
+            <div class="carousel-inner">
+                <div class="carousel-item" class="active">
+                    <img src="Butterfly.jpg" height="100" width="100">
+                </div>
+                <div class="carousel-item">
+                    <img src="Butterfly.jpg" height="100" width="100">
+                </div>
+                <div class="carousel-item">
+                    <img src="Butterfly.jpg" height="100" width="100">
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#place"></a>
+        </div>
+<!--affix-->
+<!--section-->
+<!--table-->
+<!--modal-->
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+    </div>
+</body>
+</html>
